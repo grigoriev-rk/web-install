@@ -53,8 +53,7 @@
     {
       "id": "rutoken-toolkit",
       "name": "Рутокен Менеджер",
-      "version": "3.0.5",
-      ...
+      "version": "3.0.5"
     }
   ]
 }
@@ -67,8 +66,8 @@
 {
   "sessionId": "uuid-строка",
   "eventType": "ping | install | update | error",
-  "componentId": "rutoken-plugin", // опционально для 'ping'
-  "componentVersion": "4.0.1",     // опционально для 'ping'
+  "componentId": "rutoken-plugin", 
+  "componentVersion": "4.0.1",     
   "os": "windows-10",
   "arch": "x64",
   "installerVersion": "1.0.0",
